@@ -1,0 +1,522 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Yueyue's Bilingual Library</title>
+        <style>
+            body { font-family: 'Segoe UI', sans-serif; background: #fafafa; padding: 20px; text-align: center; }
+            h1 { color: #444; margin-bottom: 30px; }
+            .tabs { margin-bottom: 30px; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+            .tab-btn { padding: 12px 30px; border: none; background: #e0e0e0; border-radius: 25px; cursor: pointer; font-size: 16px; transition: 0.3s; color: #555; font-weight: 600; }
+            .tab-btn:hover { background: #d0d0d0; }
+            .tab-btn.active { background: #FFC107; color: #000; transform: scale(1.05); box-shadow: 0 4px 10px rgba(255, 193, 7, 0.4); }
+
+            .set-section { display: none; animation: fadeIn 0.4s ease-out; }
+            .set-section.active { display: block; }
+
+            .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 25px; max-width: 1400px; margin: 0 auto; }
+            .book-card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08); text-decoration: none; color: #333; transition: all 0.3s ease; display: flex; flex-direction: column; }
+            .book-card:hover { transform: translateY(-8px); box-shadow: 0 12px 24px rgba(0,0,0,0.15); }
+
+            .cover-box { height: 200px; overflow: hidden; background: #f4f4f4; position: relative; }
+            .cover-box img { width: 100%; height: 100%; object-fit: cover; object-position: right; transition: transform 0.5s; }
+            .book-card:hover .cover-box img { transform: scale(1.05); }
+            .book-info { padding: 15px; font-weight: bold; font-size: 15px; flex-grow: 1; display: flex; align-items: center; justify-content: center; line-height: 1.4; }
+            @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        </style>
+    </head>
+    <body>
+        <h1>📚 Yueyue's Bilingual Library (US/UK)</h1>
+        <div class="tabs"><button class="tab-btn active" onclick="openSet('Decodable Set 1a-reorder')">Decodable Set 1a</button>
+<button class="tab-btn " onclick="openSet('Decodable Set 1b-reorder')">Decodable Set 1b</button>
+<button class="tab-btn " onclick="openSet('Decodable Set 2-reorder')">Decodable Set 2</button>
+<button class="tab-btn " onclick="openSet('Decodable Set 3-reorder')">Decodable Set 3</button>
+</div>
+        
+        <div id="Decodable Set 1a-reorder" class="set-section active">
+            <div class="grid">
+            <a href="Decodable Set 1a-reorder/Decodable Book 1 - Sam/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 1 - Sam/spread_1.jpg" loading="lazy" alt="Decodable Book 1 - Sam">
+                </div>
+                <div class="book-info">Decodable Book 1 - Sam</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 2 - The Cat/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 2 - The Cat/spread_1.jpg" loading="lazy" alt="Decodable Book 2 - The Cat">
+                </div>
+                <div class="book-info">Decodable Book 2 - The Cat</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 3 - A Cat and a hat/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 3 - A Cat and a hat/spread_1.jpg" loading="lazy" alt="Decodable Book 3 - A Cat and a hat">
+                </div>
+                <div class="book-info">Decodable Book 3 - A Cat and a hat</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 4 - The Rat/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 4 - The Rat/spread_1.jpg" loading="lazy" alt="Decodable Book 4 - The Rat">
+                </div>
+                <div class="book-info">Decodable Book 4 - The Rat</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 5 - Pam and the Mat/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 5 - Pam and the Mat/spread_1.jpg" loading="lazy" alt="Decodable Book 5 - Pam and the Mat">
+                </div>
+                <div class="book-info">Decodable Book 5 - Pam and the Mat</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 6 - Jim and the Cap/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 6 - Jim and the Cap/spread_1.jpg" loading="lazy" alt="Decodable Book 6 - Jim and the Cap">
+                </div>
+                <div class="book-info">Decodable Book 6 - Jim and the Cap</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 7 - Sam at Bat/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 7 - Sam at Bat/spread_1.jpg" loading="lazy" alt="Decodable Book 7 - Sam at Bat">
+                </div>
+                <div class="book-info">Decodable Book 7 - Sam at Bat</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 8 - The Fin/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 8 - The Fin/spread_1.jpg" loading="lazy" alt="Decodable Book 8 - The Fin">
+                </div>
+                <div class="book-info">Decodable Book 8 - The Fin</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 9 - The Big Hat/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 9 - The Big Hat/spread_1.jpg" loading="lazy" alt="Decodable Book 9 - The Big Hat">
+                </div>
+                <div class="book-info">Decodable Book 9 - The Big Hat</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 10 - Kip the Kid/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 10 - Kip the Kid/spread_1.jpg" loading="lazy" alt="Decodable Book 10 - Kip the Kid">
+                </div>
+                <div class="book-info">Decodable Book 10 - Kip the Kid</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 11 - Jon and the Job/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 11 - Jon and the Job/spread_1.jpg" loading="lazy" alt="Decodable Book 11 - Jon and the Job">
+                </div>
+                <div class="book-info">Decodable Book 11 - Jon and the Job</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 12 - Sick/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 12 - Sick/spread_1.jpg" loading="lazy" alt="Decodable Book 12 - Sick">
+                </div>
+                <div class="book-info">Decodable Book 12 - Sick</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 13 - Deb the Hen/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 13 - Deb the Hen/spread_1.jpg" loading="lazy" alt="Decodable Book 13 - Deb the Hen">
+                </div>
+                <div class="book-info">Decodable Book 13 - Deb the Hen</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 14 - The Big Sack/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 14 - The Big Sack/spread_1.jpg" loading="lazy" alt="Decodable Book 14 - The Big Sack">
+                </div>
+                <div class="book-info">Decodable Book 14 - The Big Sack</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 15 - The Van/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 15 - The Van/spread_1.jpg" loading="lazy" alt="Decodable Book 15 - The Van">
+                </div>
+                <div class="book-info">Decodable Book 15 - The Van</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 16 - Kim's Cut/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 16 - Kim's Cut/spread_1.jpg" loading="lazy" alt="Decodable Book 16 - Kim's Cut">
+                </div>
+                <div class="book-info">Decodable Book 16 - Kim's Cut</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 17 - The Fish Wish/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 17 - The Fish Wish/spread_1.jpg" loading="lazy" alt="Decodable Book 17 - The Fish Wish">
+                </div>
+                <div class="book-info">Decodable Book 17 - The Fish Wish</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 18 - Beth and the Path/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 18 - Beth and the Path/spread_1.jpg" loading="lazy" alt="Decodable Book 18 - Beth and the Path">
+                </div>
+                <div class="book-info">Decodable Book 18 - Beth and the Path</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 19 - The Cash/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 19 - The Cash/spread_1.jpg" loading="lazy" alt="Decodable Book 19 - The Cash">
+                </div>
+                <div class="book-info">Decodable Book 19 - The Cash</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 20 - Wham/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 20 - Wham/spread_1.jpg" loading="lazy" alt="Decodable Book 20 - Wham">
+                </div>
+                <div class="book-info">Decodable Book 20 - Wham</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 21 - Kim and the Box/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 21 - Kim and the Box/spread_1.jpg" loading="lazy" alt="Decodable Book 21 - Kim and the Box">
+                </div>
+                <div class="book-info">Decodable Book 21 - Kim and the Box</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 22 - Fox and the Duck/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 22 - Fox and the Duck/spread_1.jpg" loading="lazy" alt="Decodable Book 22 - Fox and the Duck">
+                </div>
+                <div class="book-info">Decodable Book 22 - Fox and the Duck</div>
+            </a>
+            
+            <a href="Decodable Set 1a-reorder/Decodable Book 23 - Zip It/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1a-reorder/Decodable Book 23 - Zip It/spread_1.jpg" loading="lazy" alt="Decodable Book 23 - Zip It">
+                </div>
+                <div class="book-info">Decodable Book 23 - Zip It</div>
+            </a>
+            </div>
+        </div>
+        
+        <div id="Decodable Set 1b-reorder" class="set-section ">
+            <div class="grid">
+            <a href="Decodable Set 1b-reorder/Decodable Set 1b - Book 1 - Jess and the Doll/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1b-reorder/Decodable Set 1b - Book 1 - Jess and the Doll/spread_1.jpg" loading="lazy" alt="Decodable Set 1b - Book 1 - Jess and the Doll">
+                </div>
+                <div class="book-info">Decodable Set 1b - Book 1 - Jess and the Doll</div>
+            </a>
+            
+            <a href="Decodable Set 1b-reorder/Decodable Set 1b - Book 2 - The Piglets/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1b-reorder/Decodable Set 1b - Book 2 - The Piglets/spread_1.jpg" loading="lazy" alt="Decodable Set 1b - Book 2 - The Piglets">
+                </div>
+                <div class="book-info">Decodable Set 1b - Book 2 - The Piglets</div>
+            </a>
+            
+            <a href="Decodable Set 1b-reorder/Decodable Set 1b - Book 3 - The Sled/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1b-reorder/Decodable Set 1b - Book 3 - The Sled/spread_1.jpg" loading="lazy" alt="Decodable Set 1b - Book 3 - The Sled">
+                </div>
+                <div class="book-info">Decodable Set 1b - Book 3 - The Sled</div>
+            </a>
+            
+            <a href="Decodable Set 1b-reorder/Decodable Set 1b - Book 4 - The Crab/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1b-reorder/Decodable Set 1b - Book 4 - The Crab/spread_1.jpg" loading="lazy" alt="Decodable Set 1b - Book 4 - The Crab">
+                </div>
+                <div class="book-info">Decodable Set 1b - Book 4 - The Crab</div>
+            </a>
+            
+            <a href="Decodable Set 1b-reorder/Decodable Set 1b - Book 5 - Kim's Stash/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1b-reorder/Decodable Set 1b - Book 5 - Kim's Stash/spread_1.jpg" loading="lazy" alt="Decodable Set 1b - Book 5 - Kim's Stash">
+                </div>
+                <div class="book-info">Decodable Set 1b - Book 5 - Kim's Stash</div>
+            </a>
+            
+            <a href="Decodable Set 1b-reorder/Decodable Set 1b - Book 6 - Rolf and the Clubs/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1b-reorder/Decodable Set 1b - Book 6 - Rolf and the Clubs/spread_1.jpg" loading="lazy" alt="Decodable Set 1b - Book 6 - Rolf and the Clubs">
+                </div>
+                <div class="book-info">Decodable Set 1b - Book 6 - Rolf and the Clubs</div>
+            </a>
+            
+            <a href="Decodable Set 1b-reorder/Decodable Set 1b - Book 7 - The Math Test/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1b-reorder/Decodable Set 1b - Book 7 - The Math Test/spread_1.jpg" loading="lazy" alt="Decodable Set 1b - Book 7 - The Math Test">
+                </div>
+                <div class="book-info">Decodable Set 1b - Book 7 - The Math Test</div>
+            </a>
+            
+            <a href="Decodable Set 1b-reorder/Decodable Set 1b - Book 8 - Josalind Camps/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1b-reorder/Decodable Set 1b - Book 8 - Josalind Camps/spread_1.jpg" loading="lazy" alt="Decodable Set 1b - Book 8 - Josalind Camps">
+                </div>
+                <div class="book-info">Decodable Set 1b - Book 8 - Josalind Camps</div>
+            </a>
+            
+            <a href="Decodable Set 1b-reorder/Decodable Set 1b - Book 9 - The Contest/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1b-reorder/Decodable Set 1b - Book 9 - The Contest/spread_1.jpg" loading="lazy" alt="Decodable Set 1b - Book 9 - The Contest">
+                </div>
+                <div class="book-info">Decodable Set 1b - Book 9 - The Contest</div>
+            </a>
+            
+            <a href="Decodable Set 1b-reorder/Decodable Set 1b - Book 10 - The Rink/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1b-reorder/Decodable Set 1b - Book 10 - The Rink/spread_1.jpg" loading="lazy" alt="Decodable Set 1b - Book 10 - The Rink">
+                </div>
+                <div class="book-info">Decodable Set 1b - Book 10 - The Rink</div>
+            </a>
+            
+            <a href="Decodable Set 1b-reorder/Decodable Set 1b - Book 11 - Tink and Volt/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1b-reorder/Decodable Set 1b - Book 11 - Tink and Volt/spread_1.jpg" loading="lazy" alt="Decodable Set 1b - Book 11 - Tink and Volt">
+                </div>
+                <div class="book-info">Decodable Set 1b - Book 11 - Tink and Volt</div>
+            </a>
+            
+            <a href="Decodable Set 1b-reorder/Decodable Set 1b - Book 12 - The Golf Pro/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 1b-reorder/Decodable Set 1b - Book 12 - The Golf Pro/spread_1.jpg" loading="lazy" alt="Decodable Set 1b - Book 12 - The Golf Pro">
+                </div>
+                <div class="book-info">Decodable Set 1b - Book 12 - The Golf Pro</div>
+            </a>
+            </div>
+        </div>
+        
+        <div id="Decodable Set 2-reorder" class="set-section ">
+            <div class="grid">
+            <a href="Decodable Set 2-reorder/set-2-book-1-lost/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 2-reorder/set-2-book-1-lost/spread_1.jpg" loading="lazy" alt="set-2-book-1-lost">
+                </div>
+                <div class="book-info">set-2-book-1-lost</div>
+            </a>
+            
+            <a href="Decodable Set 2-reorder/set-2-book-10-a-trip-to-the-beach/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 2-reorder/set-2-book-10-a-trip-to-the-beach/spread_1.jpg" loading="lazy" alt="set-2-book-10-a-trip-to-the-beach">
+                </div>
+                <div class="book-info">set-2-book-10-a-trip-to-the-beach</div>
+            </a>
+            
+            <a href="Decodable Set 2-reorder/set-2-book-11-mike-and-the-snail/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 2-reorder/set-2-book-11-mike-and-the-snail/spread_1.jpg" loading="lazy" alt="set-2-book-11-mike-and-the-snail">
+                </div>
+                <div class="book-info">set-2-book-11-mike-and-the-snail</div>
+            </a>
+            
+            <a href="Decodable Set 2-reorder/set-2-book-12-the-biggest-and-the-best/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 2-reorder/set-2-book-12-the-biggest-and-the-best/spread_1.jpg" loading="lazy" alt="set-2-book-12-the-biggest-and-the-best">
+                </div>
+                <div class="book-info">set-2-book-12-the-biggest-and-the-best</div>
+            </a>
+            
+            <a href="Decodable Set 2-reorder/set-2-book-13-the-alaska-trip/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 2-reorder/set-2-book-13-the-alaska-trip/spread_1.jpg" loading="lazy" alt="set-2-book-13-the-alaska-trip">
+                </div>
+                <div class="book-info">set-2-book-13-the-alaska-trip</div>
+            </a>
+            
+            <a href="Decodable Set 2-reorder/set-2-book-14-sam-and-the-project/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 2-reorder/set-2-book-14-sam-and-the-project/spread_1.jpg" loading="lazy" alt="set-2-book-14-sam-and-the-project">
+                </div>
+                <div class="book-info">set-2-book-14-sam-and-the-project</div>
+            </a>
+            
+            <a href="Decodable Set 2-reorder/set-2-book-15-josalind-cooks/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 2-reorder/set-2-book-15-josalind-cooks/spread_1.jpg" loading="lazy" alt="set-2-book-15-josalind-cooks">
+                </div>
+                <div class="book-info">set-2-book-15-josalind-cooks</div>
+            </a>
+            
+            <a href="Decodable Set 2-reorder/set-2-book-16-sweet-pea-the-chicken/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 2-reorder/set-2-book-16-sweet-pea-the-chicken/spread_1.jpg" loading="lazy" alt="set-2-book-16-sweet-pea-the-chicken">
+                </div>
+                <div class="book-info">set-2-book-16-sweet-pea-the-chicken</div>
+            </a>
+            
+            <a href="Decodable Set 2-reorder/set-2-book-17-norm-the-horse/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 2-reorder/set-2-book-17-norm-the-horse/spread_1.jpg" loading="lazy" alt="set-2-book-17-norm-the-horse">
+                </div>
+                <div class="book-info">set-2-book-17-norm-the-horse</div>
+            </a>
+            
+            <a href="Decodable Set 2-reorder/set-2-book-18-the-perfect-pets/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 2-reorder/set-2-book-18-the-perfect-pets/spread_1.jpg" loading="lazy" alt="set-2-book-18-the-perfect-pets">
+                </div>
+                <div class="book-info">set-2-book-18-the-perfect-pets</div>
+            </a>
+            
+            <a href="Decodable Set 2-reorder/set-2-book-2-magic-tricks/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 2-reorder/set-2-book-2-magic-tricks/spread_1.jpg" loading="lazy" alt="set-2-book-2-magic-tricks">
+                </div>
+                <div class="book-info">set-2-book-2-magic-tricks</div>
+            </a>
+            
+            <a href="Decodable Set 2-reorder/set-2-book-3-the-problem-with-beth/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 2-reorder/set-2-book-3-the-problem-with-beth/spread_1.jpg" loading="lazy" alt="set-2-book-3-the-problem-with-beth">
+                </div>
+                <div class="book-info">set-2-book-3-the-problem-with-beth</div>
+            </a>
+            
+            <a href="Decodable Set 2-reorder/set-2-book-4-bad-jokes/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 2-reorder/set-2-book-4-bad-jokes/spread_1.jpg" loading="lazy" alt="set-2-book-4-bad-jokes">
+                </div>
+                <div class="book-info">set-2-book-4-bad-jokes</div>
+            </a>
+            
+            <a href="Decodable Set 2-reorder/set-2-book-5-rude-reptiles/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 2-reorder/set-2-book-5-rude-reptiles/spread_1.jpg" loading="lazy" alt="set-2-book-5-rude-reptiles">
+                </div>
+                <div class="book-info">set-2-book-5-rude-reptiles</div>
+            </a>
+            
+            <a href="Decodable Set 2-reorder/set-2-book-6-bike-stunts/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 2-reorder/set-2-book-6-bike-stunts/spread_1.jpg" loading="lazy" alt="set-2-book-6-bike-stunts">
+                </div>
+                <div class="book-info">set-2-book-6-bike-stunts</div>
+            </a>
+            
+            <a href="Decodable Set 2-reorder/set-2-book-7-swimming-lessons/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 2-reorder/set-2-book-7-swimming-lessons/spread_1.jpg" loading="lazy" alt="set-2-book-7-swimming-lessons">
+                </div>
+                <div class="book-info">set-2-book-7-swimming-lessons</div>
+            </a>
+            
+            <a href="Decodable Set 2-reorder/set-2-book-8-the-pet-rabbit/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 2-reorder/set-2-book-8-the-pet-rabbit/spread_1.jpg" loading="lazy" alt="set-2-book-8-the-pet-rabbit">
+                </div>
+                <div class="book-info">set-2-book-8-the-pet-rabbit</div>
+            </a>
+            
+            <a href="Decodable Set 2-reorder/set-2-book-9-the-telescope/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 2-reorder/set-2-book-9-the-telescope/spread_1.jpg" loading="lazy" alt="set-2-book-9-the-telescope">
+                </div>
+                <div class="book-info">set-2-book-9-the-telescope</div>
+            </a>
+            </div>
+        </div>
+        
+        <div id="Decodable Set 3-reorder" class="set-section ">
+            <div class="grid">
+            <a href="Decodable Set 3-reorder/st-3-bk-1-Saul and Paul at the Mall/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 3-reorder/st-3-bk-1-Saul and Paul at the Mall/spread_1.jpg" loading="lazy" alt="st-3-bk-1-Saul and Paul at the Mall">
+                </div>
+                <div class="book-info">st-3-bk-1-Saul and Paul at the Mall</div>
+            </a>
+            
+            <a href="Decodable Set 3-reorder/st-3-bk-10-The Sleigh Ride/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 3-reorder/st-3-bk-10-The Sleigh Ride/spread_1.jpg" loading="lazy" alt="st-3-bk-10-The Sleigh Ride">
+                </div>
+                <div class="book-info">st-3-bk-10-The Sleigh Ride</div>
+            </a>
+            
+            <a href="Decodable Set 3-reorder/st-3-bk-11-The Hockey Game/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 3-reorder/st-3-bk-11-The Hockey Game/spread_1.jpg" loading="lazy" alt="st-3-bk-11-The Hockey Game">
+                </div>
+                <div class="book-info">st-3-bk-11-The Hockey Game</div>
+            </a>
+            
+            <a href="Decodable Set 3-reorder/st-3-bk-2-Boing/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 3-reorder/st-3-bk-2-Boing/spread_1.jpg" loading="lazy" alt="st-3-bk-2-Boing">
+                </div>
+                <div class="book-info">st-3-bk-2-Boing</div>
+            </a>
+            
+            <a href="Decodable Set 3-reorder/st-3-bk-3-The Manners Coach/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 3-reorder/st-3-bk-3-The Manners Coach/spread_1.jpg" loading="lazy" alt="st-3-bk-3-The Manners Coach">
+                </div>
+                <div class="book-info">st-3-bk-3-The Manners Coach</div>
+            </a>
+            
+            <a href="Decodable Set 3-reorder/st-3-bk-4-The Gaint Wombats/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 3-reorder/st-3-bk-4-The Gaint Wombats/spread_1.jpg" loading="lazy" alt="st-3-bk-4-The Gaint Wombats">
+                </div>
+                <div class="book-info">st-3-bk-4-The Gaint Wombats</div>
+            </a>
+            
+            <a href="Decodable Set 3-reorder/st-3-bk-5-Training Sparkle/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 3-reorder/st-3-bk-5-Training Sparkle/spread_1.jpg" loading="lazy" alt="st-3-bk-5-Training Sparkle">
+                </div>
+                <div class="book-info">st-3-bk-5-Training Sparkle</div>
+            </a>
+            
+            <a href="Decodable Set 3-reorder/st-3-bk-6-A New Hobby/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 3-reorder/st-3-bk-6-A New Hobby/spread_1.jpg" loading="lazy" alt="st-3-bk-6-A New Hobby">
+                </div>
+                <div class="book-info">st-3-bk-6-A New Hobby</div>
+            </a>
+            
+            <a href="Decodable Set 3-reorder/st-3-bk-7-Neal's Birthday/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 3-reorder/st-3-bk-7-Neal's Birthday/spread_1.jpg" loading="lazy" alt="st-3-bk-7-Neal's Birthday">
+                </div>
+                <div class="book-info">st-3-bk-7-Neal's Birthday</div>
+            </a>
+            
+            <a href="Decodable Set 3-reorder/st-3-bk-8-The Garage Sale/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 3-reorder/st-3-bk-8-The Garage Sale/spread_1.jpg" loading="lazy" alt="st-3-bk-8-The Garage Sale">
+                </div>
+                <div class="book-info">st-3-bk-8-The Garage Sale</div>
+            </a>
+            
+            <a href="Decodable Set 3-reorder/st-3-bk-9-The Cruise/index.html" class="book-card">
+                <div class="cover-box">
+                    <img src="Decodable Set 3-reorder/st-3-bk-9-The Cruise/spread_1.jpg" loading="lazy" alt="st-3-bk-9-The Cruise">
+                </div>
+                <div class="book-info">st-3-bk-9-The Cruise</div>
+            </a>
+            </div>
+        </div>
+        
+
+        <script>
+            function openSet(setName) {
+                document.querySelectorAll('.set-section').forEach(el => el.classList.remove('active'));
+                document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+
+                const target = document.getElementById(setName);
+                if (target) target.classList.add('active');
+
+                const buttons = document.querySelectorAll('.tab-btn');
+                for (let btn of buttons) {
+                    if (btn.textContent === setName.replace("-reorder", "")) {
+                        btn.classList.add('active');
+                        break;
+                    }
+                }
+            }
+        </script>
+    </body>
+    </html>
+    
